@@ -1,0 +1,14 @@
+{
+  "name": "pstack-paperclip",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build:payload": "node scripts/build-payload.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

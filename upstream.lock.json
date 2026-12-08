@@ -1,0 +1,12 @@
+{
+  "repository": "michael-denyer/pstack-claude",
+  "commit": "c2463a4db9f83c3f19660ad0c946f5a73ec50fbc",
+  "snapshotDigest": "3bd3d17fe975641e4945d7c1f5f80c21d55548ee007f2b8d8eade31b6354d3b3",
+  "skillCount": 69,
+  "fileCount": 720,
+  "serverInventoryOnly": true,
+  "absentFromReportedServerListing": [
+    "no-prose",
+    "reframe"
+  ]
+}

@@ -1,0 +1,44 @@
+schema: paperclip/v1
+agents:
+  engineering-orchestrator:
+    adapter:
+      type: codex_local
+    runtime:
+      heartbeat:
+        enabled: false
+  project-analyst-architect:
+    adapter:
+      type: codex_local
+    runtime:
+      heartbeat:
+        enabled: false
+  implementation-engineer:
+    adapter:
+      type: codex_local
+    runtime:
+      heartbeat:
+        enabled: false
+  verification-engineer:
+    adapter:
+      type: codex_local
+    runtime:
+      heartbeat:
+        enabled: false
+  independent-reviewer:
+    adapter:
+      type: codex_local
+    runtime:
+      heartbeat:
+        enabled: false
+  delivery-engineer:
+    adapter:
+      type: codex_local
+    runtime:
+      heartbeat:
+        enabled: false
+  knowledge-skills-maintainer:
+    adapter:
+      type: codex_local
+    runtime:
+      heartbeat:
+        enabled: false
